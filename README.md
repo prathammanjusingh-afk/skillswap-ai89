@@ -163,8 +163,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 npm run dev
 
 6. Open your browser:
-
-http://localhost:3000
+https://skillswap-ai-eight.vercel.app⁠
 
 ---
 
